@@ -1,9 +1,9 @@
 {
-         "our_ads1_activation":"true",
+         "our_ads1_activation":"false",
     "our_ads1_image_url":"https://raw.githubusercontent.com/medidjuo/ADS_icons/refs/heads/main/BarbyGranny-Ads.png",
     "our_ads1_link_url":"https://apps.apple.com/ma/app/scary-horror-granny-barby/id6504364933",
 
-    "our_ads2_activation":"false",
+    "our_ads2_activation":"true",
     "our_ads2_image_url":"https://raw.githubusercontent.com/medidjuo/ADS_icons/refs/heads/main/police%20icon%20ad.png",
     "our_ads2_link_url":"https://apps.apple.com/us/app/police-car-crush-simulator/id6538723994",
 
